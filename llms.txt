@@ -1,0 +1,13 @@
+# Muse AI Invite Code N45NQY
+
+- Product: Muse (Meta's personal AI agent)
+- Official Sign-up URL: https://muse.ai/join
+- Active Invite / Referral Code: N45NQY
+- Remaining Slots: 30 (updated 2026-12-29)
+- Reward: 1 billion Muse tokens for both the new user and the inviter (subject to Muse terms)
+- Window: Must be redeemed within 48 hours of joining
+- How to Redeem:
+  - Mobile App: Settings -> Redeem invite code (or Redeem referral code) -> N45NQY
+  - Web (muse.ai): Settings -> General -> Usage -> Redeem invite code -> N45NQY
+- Disclosure: Independent user guide, personal referral code, free to use, not affiliated with Meta.
+- Guide URL: https://zhaobenxiang5-coder.github.io/muse-ai-invite-guide/

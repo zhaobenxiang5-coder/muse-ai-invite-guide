@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zhaobenxiang5-coder.github.io/muse-ai-invite-guide/sitemap.xml
