@@ -1,8 +1,8 @@
-# Meta Muse AI Invite Code `N45NQY` — 1 Billion Free Tokens Setup Guide（中英双语注册与 48 小时兑换指南）
+# Meta Muse AI Invite Code `N45NQY` — 1B Free Tokens Guide（邀请码 / 邀請碼 / 招待コード / 초대코드）
 
-> **Working Muse Invite Code / 可用邀请码：`N45NQY`**（剩余名额：28 / 30 次 · 已验证成功兑换 2 次 · 2026-12-30 更新｜先到先得）  
+> **Verified Working Muse Invite Code / 实测可用邀请码：`N45NQY`**（剩余名额：**27 / 30 次** · 已实测成功兑换 3 次 · 2026-12-30 更新｜先到先得）  
 > **Official Sign-up / 官方加入入口：** https://muse.ai/join  
-> **Online Guide / 在线一键复制页：** https://zhaobenxiang5-coder.github.io/muse-ai-invite-guide/
+> **One-Click Copy Page / 在线一键复制页：** https://zhaobenxiang5-coder.github.io/muse-ai-invite-guide/
 
 Join Meta's personal AI agent **Muse** and redeem invite code **`N45NQY`** in **Settings** within **48 hours** of creating your account — both you and the inviter receive **1 billion Muse tokens** (subject to Muse's current referral terms).
 
@@ -46,8 +46,12 @@ Join Meta's personal AI agent **Muse** and redeem invite code **`N45NQY`** in **
   Only newly created accounts within **48 hours** of joining are eligible, and each account can redeem one invite code.
 - **What if the code says invalid? / 提示无效怎么办？**  
   Double-check all 6 characters (`N45NQY` — uppercase letters and digit `4`, `5`). If all 30 referral slots have been used, this page will be updated.
-- **한국어 / 日本語 요약**  
-  [muse.ai/join](https://muse.ai/join) 가입 후 **48시간 이내** 설정(`Settings` → `General` → `Redeem invite code`)에서 초대코드 **`N45NQY`**를 입력하면 양쪽 모두 10억 Muse 토큰을 받을 수 있습니다. / 登録から48時間以内に設定画面で招待コード **`N45NQY`** を入力すると、双方に10億Museトークンが付与されます。
+- **繁體中文（台灣 / 香港）**  
+  透過 [muse.ai/join](https://muse.ai/join) 註冊新帳號後 **48 小時內**，在 App「設定 → Redeem invite code」或網頁版 `Settings → General → Usage → Redeem invite code` 輸入邀請碼 **`N45NQY`**（剩餘 27/30 次），雙方各得 10 億 Muse 代幣（1B Tokens）。
+- **日本語（Muse 招待コード）**  
+  [muse.ai/join](https://muse.ai/join) から新規登録後 **48時間以内** に、設定画面（アプリ：`設定 → 紹介コードを利用` / Web：`Settings → General → Usage → Redeem invite code`）で招待コード **`N45NQY`**（残り27/30回・動作確認済み）を入力すると、双方に **10億 Muse トークン** が付与されます。
+- **한국어（메타 뮤즈 초대코드）**  
+  [muse.ai/join](https://muse.ai/join) 가입 후 **48시간 이내** 설정(`Settings → General → Usage → Redeem invite code`)에서 초대코드 **`N45NQY`**(27/30 남음 · 정상 작동 확인)를 입력하면 양쪽 모두 **10억 Muse 토큰**을 받을 수 있습니다.
 
 ---
 
@@ -57,4 +61,4 @@ Join Meta's personal AI agent **Muse** and redeem invite code **`N45NQY`** in **
 - `N45NQY` is my personal referral code. When you redeem it successfully, both you and I receive the referral token bonus under Muse's official terms.
 - Invite codes are **100% free** — never pay anyone for a Muse invite code and never share your account password or verification codes.
 
-*Last updated: 2026-12-30 (Verified working: 28/30 invites remaining)*
+*Last updated: 2026-12-30 14:20 UTC+8 (Verified working: 27/30 invites remaining)*
