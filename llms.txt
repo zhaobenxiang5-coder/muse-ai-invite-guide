@@ -3,7 +3,7 @@
 - Product: Muse (Meta's personal AI agent)
 - Official Sign-up URL: https://muse.ai/join
 - Active Invite / Referral Code: N45NQY
-- Remaining Slots: 30 (updated 2026-12-29)
+- Remaining Slots: 28 / 30 (verified working, updated 2026-12-30)
 - Reward: 1 billion Muse tokens for both the new user and the inviter (subject to Muse terms)
 - Window: Must be redeemed within 48 hours of joining
 - How to Redeem:

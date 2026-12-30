@@ -1,6 +1,6 @@
 # Meta Muse AI Invite Code `N45NQY` — 1 Billion Free Tokens Setup Guide（中英双语注册与 48 小时兑换指南）
 
-> **Working Muse Invite Code / 可用邀请码：`N45NQY`**（剩余名额：30 次｜先到先得）  
+> **Working Muse Invite Code / 可用邀请码：`N45NQY`**（剩余名额：28 / 30 次 · 已验证成功兑换 2 次 · 2026-12-30 更新｜先到先得）  
 > **Official Sign-up / 官方加入入口：** https://muse.ai/join  
 > **Online Guide / 在线一键复制页：** https://zhaobenxiang5-coder.github.io/muse-ai-invite-guide/
 
@@ -57,4 +57,4 @@ Join Meta's personal AI agent **Muse** and redeem invite code **`N45NQY`** in **
 - `N45NQY` is my personal referral code. When you redeem it successfully, both you and I receive the referral token bonus under Muse's official terms.
 - Invite codes are **100% free** — never pay anyone for a Muse invite code and never share your account password or verification codes.
 
-*Last updated: 2026-12-29*
+*Last updated: 2026-12-30 (Verified working: 28/30 invites remaining)*
